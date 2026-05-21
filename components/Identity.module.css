@@ -1,0 +1,115 @@
+.sec {
+  position: relative;
+  padding: 5rem 1rem;
+  background-color: #050505; /* Slightly darker to contrast with other sections */
+  color: #fff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.inner {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  z-index: 2;
+}
+
+.title {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.manifesto {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.lead {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.highlight {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #fff;
+  margin: 0;
+  padding-left: 1.5rem;
+  border-left: 3px solid var(--red, #ff4d4d);
+}
+
+.highlight strong {
+  color: var(--red, #ff4d4d);
+}
+
+/* The "We Are" section gets a card-like treatment to stand out */
+.weAreBlock {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.weAreBlock p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.weAreBlock p::before {
+  content: '•';
+  color: var(--red, #ff4d4d);
+  position: absolute;
+  left: 0;
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+
+.conclusion {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.conclusion strong {
+  color: var(--red, #ff4d4d);
+}
+
+/* Footer Quote Block */
+.verdict {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: linear-gradient(180deg, rgba(255,77,77,0.05) 0%, rgba(255,77,77,0.15) 100%);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 77, 77, 0.2);
+}
+
+.verdictText {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.4;
+}
+
+.verdictSub {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 1.25rem;
+  color: var(--red, #ff4d4d);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}

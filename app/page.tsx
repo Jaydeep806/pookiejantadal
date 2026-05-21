@@ -10,6 +10,7 @@ import Chapters from '../components/Chapters';
 import Membership from '../components/Membership';
 import Feed from '../components/Feed';
 import Footer from '../components/Footer';
+import Identity from '../components/Identity';
 
 export default function Home() {
   return (
@@ -23,9 +24,10 @@ export default function Home() {
         <Issues />
         <States />
         <Wings />
-        <Chapters />
+        {/* <Chapters /> */}
         <Membership />
-        <Feed />
+        {/* <Feed /> */}
+        <Identity />
       </main>
       <Footer />
     </>
