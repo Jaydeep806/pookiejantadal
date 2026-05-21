@@ -20,11 +20,11 @@ export default function Navbar() {
         {/* Desktop Links */}
         <div className={styles.links}>
           <a onClick={() => scrollTo('election')}>2029</a>
-          <a onClick={() => scrollTo('eligibility')}>Eligibility</a>
-          <a onClick={() => scrollTo('issues')}>Issues</a>
-          <a onClick={() => scrollTo('wings')}>Wings</a>
-          <a onClick={() => scrollTo('philosophy')}>Vision</a>
           <a onClick={() => scrollTo('identity')}>Identity</a>
+          <a onClick={() => scrollTo('philosophy')}>Vision</a>
+          <a onClick={() => scrollTo('issues')}>Demands</a>
+          <a onClick={() => scrollTo('eligibility')}>Eligibility</a>
+          <a onClick={() => scrollTo('wings')}>Wings</a>
           <a className={styles.cta} onClick={() => scrollTo('membership')}>Join Now</a>
         </div>
 
