@@ -1,6 +1,7 @@
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
 import Election from '../components/Election';
+import Eligibility from '../components/Eligibility';
 import Philosophy from '../components/Philosophy';
 import Issues from '../components/Issues';
 import States from '../components/States';
@@ -16,7 +17,8 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <Election />
+        {/* <Election /> */}
+        <Eligibility />
         <Philosophy />
         <Issues />
         <States />
