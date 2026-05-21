@@ -45,11 +45,12 @@ export default function Navbar() {
         <div className={styles.mobileMenu}>
           {[
             ['2029 Election', 'election'],
-            ['Issues', 'issues'],
-            ['States', 'states'],
+            ['Identity', 'identity'],
+            ['Vision', 'philosophy'],
+            ['Demands', 'issues'],
+            ['Eligibility', 'eligibility'],
             ['Wings', 'wings'],
-            ['Colleges', 'chapters'],
-            ['Feed', 'feed'],
+            ['Join Now', 'membership']
           ].map(([label, id]) => (
             <a
               key={id}
