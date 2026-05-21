@@ -1,0 +1,147 @@
+.sec {
+  background: var(--beige);
+  padding: 80px 24px;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.box {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.boxTitle {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.boxTitle::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.roleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.roleRow:last-child { border: none; padding-bottom: 0; }
+
+.roleName { font-size: 13px; font-weight: 600; color: var(--text); }
+.roleFn {
+  font-size: 11px;
+  color: var(--muted);
+  text-align: right;
+  max-width: 200px;
+  line-height: 1.4;
+  font-weight: 300;
+}
+
+.calRow {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+
+.calRow:last-child { border: none; padding-bottom: 0; }
+
+.calWk {
+  font-family: monospace;
+  font-size: 9px;
+  color: var(--red);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--red-light);
+  border: 1px solid rgba(192, 24, 42, 0.15);
+  padding: 3px 6px;
+  border-radius: 2px;
+  text-align: center;
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.calAct {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.successMsg { text-align: center; padding: 20px; }
+.successIco { font-size: 40px; margin-bottom: 12px; }
+.successTitle { font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 8px; font-family: 'Playfair Display', serif; }
+.successText { font-size: 13px; color: var(--muted); line-height: 1.65; font-weight: 300; }
+
+.chapterList { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+
+.chapterItem {
+  background: var(--beige);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chName { font-size: 13px; font-weight: 600; color: var(--text); }
+.chMeta { font-size: 11px; color: var(--muted); margin-top: 2px; font-weight: 300; }
+
+.joinBtn {
+  padding: 6px 14px;
+  background: transparent;
+  border: 1px solid var(--red);
+  border-radius: 3px;
+  color: var(--red);
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-family: 'IBM Plex Sans', sans-serif;
+  transition: all 0.18s;
+  white-space: nowrap;
+}
+
+.joinBtn:hover { background: var(--red); color: #fff; }
+.joined { background: var(--red) !important; color: #fff !important; }
+
+@media (max-width: 768px) {
+  .sec { padding: 56px 16px; }
+  .layout { grid-template-columns: 1fr; gap: 24px; }
+  .twoCol { grid-template-columns: 1fr; }
+  .roleRow { flex-direction: column; gap: 4px; }
+  .roleFn { text-align: left; max-width: none; }
+}

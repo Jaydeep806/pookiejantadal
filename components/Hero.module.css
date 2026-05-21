@@ -1,0 +1,151 @@
+.hero {
+  min-height: 100vh;
+  background: var(--black);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 24px 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.geoLines {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 400px;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.06;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  color: var(--red);
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.eyebrow::after {
+  content: '';
+  width: 40px;
+  height: 1px;
+  background: var(--red);
+  opacity: 0.5;
+}
+
+.h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 8vw, 96px);
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.0;
+  margin-bottom: 8px;
+}
+
+.h1 em {
+  color: var(--red);
+  font-style: normal;
+}
+
+.hindi {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(18px, 2.5vw, 28px);
+  color: rgba(245, 240, 232, 0.5);
+  margin-bottom: 32px;
+  letter-spacing: 0.02em;
+}
+
+.taglineWrap {
+  margin-bottom: 40px;
+  min-height: 80px;
+}
+
+.tagline {
+  font-size: clamp(16px, 2vw, 22px);
+  color: rgba(245, 240, 232, 0.75);
+  line-height: 1.5;
+  font-weight: 300;
+  animation: fadeIn 0.6s ease;
+}
+
+.tagline strong {
+  color: var(--red);
+  font-weight: 600;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.mainTag {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(22px, 3vw, 36px);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.mainTag span { color: var(--red); }
+
+.sub {
+  font-size: 14px;
+  color: rgba(245, 240, 232, 0.4);
+  font-weight: 300;
+  margin-bottom: 40px;
+  max-width: 560px;
+  line-height: 1.75;
+}
+
+.btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  flex-wrap: wrap;
+}
+
+.stat { text-align: left; }
+
+.statNum {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.3);
+  margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 80px 16px 48px; }
+  .geoLines { width: 200px; }
+  .stats { gap: 20px; }
+}
